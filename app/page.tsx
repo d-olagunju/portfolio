@@ -73,8 +73,17 @@ export default function Home() {
           {projects.map((project, index) => (
             <div key={index} className="bg-[#111111] border border-gray-800 rounded-2xl p-6 hover:border-gray-600 transition-colors group">
               <h3 className="text-2xl font-bold mb-2 group-hover:text-blue-400 transition-colors">{project.title}</h3>
-              <p className="text-gray-400 mb-6 text-sm leading-relaxed">{project.description}</p>
+              <p className="text-gray-400 mb-4 text-sm leading-relaxed">{project.description}</p>
               
+              {/* Demo Credentials Box */}
+              {project.title === "Convo Meal Ticketer" && (
+                <div className="bg-[#161b22] border border-gray-700 p-3 rounded-lg mb-6 text-sm">
+                  <p className="font-bold text-gray-300 mb-1">🔑 Test Credentials:</p>
+                  <p className="text-gray-400"><strong className="text-blue-400">Admin PIN:</strong> 1234</p>
+                  <p className="text-gray-400"><strong className="text-blue-400">Vendor Login:</strong> Username: <code className="bg-gray-800 px-1 rounded">demo_vendor</code> | Password: <code className="bg-gray-800 px-1 rounded">demo123</code></p>
+                </div>
+              )}
+
               <div className="flex flex-wrap gap-2 mb-6">
                 {project.tech.map(t => (
                   <span key={t} className="bg-blue-500/10 text-blue-400 text-xs px-2 py-1 rounded border border-blue-500/20">{t}</span>
