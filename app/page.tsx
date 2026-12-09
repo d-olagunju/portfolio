@@ -6,7 +6,7 @@ export default function Home() {
       title: "Convo Meal Ticketer",
       description: "A full-stack, offline-first QR ticketing system for event meal distribution. Features real-time admin analytics, anti-fraud manual codes, and PWA support.",
       tech: ["Next.js", "Supabase", "Tailwind CSS", "PWA", "Telegram API"],
-      liveLink: "https://meal-ticket-82am.vercel.app/admin", 
+      liveLink: "https://meal-ticket-82am.vercel.app/vendor", // I changed this to /vendor so clients can instantly test the scanner
       githubLink: "https://github.com/d-olagunju/meal-ticket-",
       highlights: ["120 Cards processed", "Zero downtime", "Offline Sync"]
     },
@@ -78,9 +78,10 @@ export default function Home() {
               {/* Demo Credentials Box */}
               {project.title === "Convo Meal Ticketer" && (
                 <div className="bg-[#161b22] border border-gray-700 p-3 rounded-lg mb-6 text-sm">
-                  <p className="font-bold text-gray-300 mb-1">🔑 Test Credentials:</p>
-                  <p className="text-gray-400"><strong className="text-blue-400">Admin PIN:</strong> 1234</p>
-                  <p className="text-gray-400"><strong className="text-blue-400">Vendor Login:</strong> Username: <code className="bg-gray-800 px-1 rounded">demo_vendor</code> | Password: <code className="bg-gray-800 px-1 rounded">demo123</code></p>
+                  <p className="font-bold text-gray-300 mb-1">🔑 Test the Vendor Scanner:</p>
+                  <p className="text-gray-400 mb-1"><strong className="text-blue-400">Username:</strong> <code className="bg-gray-800 px-1 rounded">demo_vendor</code></p>
+                  <p className="text-gray-400 mb-2"><strong className="text-blue-400">Password:</strong> <code className="bg-gray-800 px-1 rounded">demo123</code></p>
+                  <p className="text-xs text-gray-500 italic">Click "Start Scanning" then click the Demo Mode text to simulate a scan.</p>
                 </div>
               )}
 
