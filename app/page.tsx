@@ -6,11 +6,31 @@ export default function Home() {
       title: "Convo Meal Ticketer",
       description: "A full-stack, offline-first QR ticketing system for event meal distribution. Features real-time admin analytics, anti-fraud manual codes, and PWA support.",
       tech: ["Next.js", "Supabase", "Tailwind CSS", "PWA", "Telegram API"],
-      liveLink: "https://meal-ticket-82am.vercel.app/vendor", // I changed this to /vendor so clients can instantly test the scanner
+      liveLink: "https://meal-ticket-82am.vercel.app/vendor", 
       githubLink: "https://github.com/d-olagunju/meal-ticket-",
-      highlights: ["120 Cards processed", "Zero downtime", "Offline Sync"]
+      demoInfo: (
+        <>
+          <p className="font-bold text-gray-300 mb-1">🔑 Test the Vendor Scanner:</p>
+          <p className="text-gray-400 mb-1"><strong className="text-blue-400">Username:</strong> <code className="bg-gray-800 px-1 rounded">demo_vendor</code></p>
+          <p className="text-gray-400 mb-2"><strong className="text-blue-400">Password:</strong> <code className="bg-gray-800 px-1 rounded">demo123</code></p>
+          <p className="text-xs text-gray-500 italic">Click "Start Scanning" then click the Demo Mode text to simulate a scan.</p>
+        </>
+      )
     },
-    // We will add the Booking System here later!
+    {
+      title: "Local Business Booking System",
+      description: "A seamless scheduling platform for service businesses. Features real-time slot management, an admin dashboard for tracking appointments, and instant Telegram push notifications for new bookings.",
+      tech: ["Next.js", "Supabase", "Tailwind CSS", "Telegram API"],
+      liveLink: "https://booking-system-two-alpha.vercel.app", // Replace with your actual vercel link
+      githubLink: "https://github.com/d-olagunju/booking-system",
+      demoInfo: (
+        <>
+          <p className="font-bold text-gray-300 mb-1">🔑 Test the Admin Dashboard:</p>
+          <p className="text-gray-400 mb-2"><strong className="text-blue-400">Admin PIN:</strong> <code className="bg-gray-800 px-1 rounded">1234</code></p>
+          <p className="text-xs text-gray-500 italic">Book an appointment on the main page, then log in to the admin dashboard to manage it.</p>
+        </>
+      )
+    }
   ]
 
   return (
@@ -71,27 +91,23 @@ export default function Home() {
         
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {projects.map((project, index) => (
-            <div key={index} className="bg-[#111111] border border-gray-800 rounded-2xl p-6 hover:border-gray-600 transition-colors group">
-              <h3 className="text-2xl font-bold mb-2 group-hover:text-blue-400 transition-colors">{project.title}</h3>
-              <p className="text-gray-400 mb-4 text-sm leading-relaxed">{project.description}</p>
-              
-              {/* Demo Credentials Box */}
-              {project.title === "Convo Meal Ticketer" && (
+            <div key={index} className="bg-[#111111] border border-gray-800 rounded-2xl p-6 hover:border-gray-600 transition-colors group flex flex-col justify-between">
+              <div>
+                <h3 className="text-2xl font-bold mb-2 group-hover:text-blue-400 transition-colors">{project.title}</h3>
+                <p className="text-gray-400 mb-4 text-sm leading-relaxed">{project.description}</p>
+                
                 <div className="bg-[#161b22] border border-gray-700 p-3 rounded-lg mb-6 text-sm">
-                  <p className="font-bold text-gray-300 mb-1">🔑 Test the Vendor Scanner:</p>
-                  <p className="text-gray-400 mb-1"><strong className="text-blue-400">Username:</strong> <code className="bg-gray-800 px-1 rounded">demo_vendor</code></p>
-                  <p className="text-gray-400 mb-2"><strong className="text-blue-400">Password:</strong> <code className="bg-gray-800 px-1 rounded">demo123</code></p>
-                  <p className="text-xs text-gray-500 italic">Click "Start Scanning" then click the Demo Mode text to simulate a scan.</p>
+                  {project.demoInfo}
                 </div>
-              )}
 
-              <div className="flex flex-wrap gap-2 mb-6">
-                {project.tech.map(t => (
-                  <span key={t} className="bg-blue-500/10 text-blue-400 text-xs px-2 py-1 rounded border border-blue-500/20">{t}</span>
-                ))}
+                <div className="flex flex-wrap gap-2 mb-6">
+                  {project.tech.map(t => (
+                    <span key={t} className="bg-blue-500/10 text-blue-400 text-xs px-2 py-1 rounded border border-blue-500/20">{t}</span>
+                  ))}
+                </div>
               </div>
 
-              <div className="flex gap-4">
+              <div className="flex gap-4 mt-auto">
                 <a href={project.liveLink} target="_blank" className="text-sm font-bold text-white hover:text-blue-400 transition-colors underline decoration-blue-500 underline-offset-4">
                   Live Demo →
                 </a>
