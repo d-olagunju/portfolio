@@ -4,30 +4,32 @@ export default function Home() {
   const projects = [
     {
       title: "Convo Meal Ticketer",
-      description: "A full-stack, offline-first QR ticketing system for event meal distribution. Features real-time admin analytics, anti-fraud manual codes, and PWA support.",
+      description: "A full-stack, offline-first QR ticketing system for event meal distribution. Features real-time admin analytics, anti-fraud random manual codes, PDF card generation, and PWA support.",
       tech: ["Next.js", "Supabase", "Tailwind CSS", "PWA", "Telegram API"],
-      liveLink: "https://meal-ticket-82am.vercel.app/vendor", 
+      liveLink: "https://meal-ticket-82am.vercel.app/vendor",
       githubLink: "https://github.com/d-olagunju/meal-ticket-",
       demoInfo: (
         <>
           <p className="font-bold text-zinc-300 mb-1">🔑 Test the Vendor Scanner:</p>
           <p className="text-zinc-400 mb-1"><strong className="text-indigo-400">Username:</strong> <code className="bg-zinc-800 px-1 rounded">demo_vendor</code></p>
           <p className="text-zinc-400 mb-2"><strong className="text-indigo-400">Password:</strong> <code className="bg-zinc-800 px-1 rounded">demo123</code></p>
-          <p className="text-xs text-zinc-500 italic">Click "Start Scanning" then click the Demo Mode text to simulate a scan.</p>
+          <p className="text-xs text-zinc-500 italic">Click "Start Scanning" then click the Demo Mode text to simulate a scan without a card.</p>
         </>
       )
     },
     {
-      title: "Local Business Booking System",
-      description: "A seamless scheduling platform for service businesses. Features real-time slot management, an admin dashboard for tracking appointments, and instant Telegram push notifications for new bookings.",
-      tech: ["Next.js", "Supabase", "Tailwind CSS", "Telegram API"],
-      liveLink: "https://booking-system-nu.vercel.app", // MAKE SURE THIS IS YOUR ACTUAL VERCEL LINK
-      githubLink: "https://github.com/d-olagunju/booking-system",
+      title: "RealBookings — Multi-Tenant Booking SaaS",
+      description: "A full multi-tenant SaaS platform allowing local businesses to sign up, manage their own services, accept/reject booking requests, view daily schedule reminders, and receive instant Telegram notifications.",
+      tech: ["Next.js", "Supabase", "Tailwind CSS", "Multi-Tenant SaaS", "Telegram API"],
+      liveLink: "https://booking-saas-brown.vercel.app",
+      githubLink: "https://github.com/d-olagunju/booking-saas",
       demoInfo: (
         <>
-          <p className="font-bold text-zinc-300 mb-1">🔑 Test the Admin Dashboard:</p>
-          <p className="text-zinc-400 mb-2"><strong className="text-indigo-400">Admin PIN:</strong> <code className="bg-zinc-800 px-1 rounded">0000</code></p>
-          <p className="text-xs text-zinc-500 italic">Book an appointment on the main page, then log in to the admin dashboard to manage it (Demo mode prevents destructive actions).</p>
+          <p className="font-bold text-zinc-300 mb-1">🔑 Test RealBookings:</p>
+          <p className="text-zinc-400 mb-1"><strong className="text-indigo-400">Customer Demo:</strong> <code className="bg-zinc-800 px-1 rounded">/b/demo-shop</code></p>
+          <p className="text-zinc-400 mb-1"><strong className="text-indigo-400">Owner Email:</strong> <code className="bg-zinc-800 px-1 rounded">demo@realbookings.com</code></p>
+          <p className="text-zinc-400 mb-2"><strong className="text-indigo-400">Owner Pass:</strong> <code className="bg-zinc-800 px-1 rounded">demo1234</code></p>
+          <p className="text-xs text-zinc-500 italic">Book an appointment as a customer, then log in as the owner to accept/reject it.</p>
         </>
       )
     }
